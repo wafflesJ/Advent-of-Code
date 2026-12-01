@@ -2,7 +2,6 @@
 using namespace std;
 
 int main() {
-	// your code goes here
     unordered_map<int,int> hash;
     int n;
     while(cin>>n)
