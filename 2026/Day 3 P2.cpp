@@ -3,9 +3,11 @@ using namespace std;
 
 int main() {
 	vector<set<int>> trees;
+	vector<string> lines;
 	string read;
 	int i=0;
 	while(cin>>read) {
+	    lines.push_back(read);
 	    if(i==0) trees.resize(read.size());
 	    for(int j=0; j<read.size(); j++) {
 	        if(read[j] == '#') 
@@ -26,11 +28,11 @@ int main() {
 	                int x = _i - _y;
 	                int y = *itb + _x;
 	                if(x >= 0 && x < trees.size() && y >= 0 && y < height) {
-	                    if(trees[x].count(y)) {
+	                    if(lines[y][x] == '#') {
 	                        x -= _x;
 	                        y -= _y;
         	                if(x >= 0 && x < trees.size() && y >= 0 && y < height) {
-        	                    if(trees[x].count(y)) res++;
+        	                    if(lines[y][x] == '#') res++;
         	                }
 	                    }
 	                }
