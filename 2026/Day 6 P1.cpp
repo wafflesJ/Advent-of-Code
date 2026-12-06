@@ -36,8 +36,6 @@ void fill(int& cur, int& x, int& y, int& dec, int d, int s, unordered_map<int, v
 }
 
 int main() {
-    auto start = std::chrono::steady_clock::now();
-
     unordered_map<int, vector<int>> connections;
     string line;
     while(getline(cin, line)) {
